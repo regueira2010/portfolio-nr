@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { personalInfo, journeyPillars } from '../data/portfolioData';
+import { personalInfo, journeyPillars, aboutTechBadges } from '../data/portfolioData';
 
 const About = () => {
   const [ref, inView] = useInView({
@@ -17,12 +17,6 @@ const About = () => {
     hidden: { opacity: 0, x: -30 },
     visible: { opacity: 1, x: 0 }
   };
-
-  const techBadges = [
-    'Java 21', 'Spring Boot 3', 'React 19', 'TypeScript', 
-    'PostgreSQL', 'TDD (JUnit 5)', 'AWS Cloud', 'Docker', 
-    'Hexagonal Arch', 'Node.js', 'Tailwind CSS', 'Git'
-  ];
 
   return (
     <section id="about" className="py-20 bg-gradient-premium">
@@ -46,7 +40,7 @@ const About = () => {
             ))}
             
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 mb-8">
-              {techBadges.map((item, index) => (
+              {aboutTechBadges.map((item, index) => (
                 <span key={index} className="bg-dark-bg/60 border border-gray-800 text-aws px-3 py-2 rounded-lg text-center text-sm font-medium hover:border-aws/50 transition-colors">
                   {item}
                 </span>

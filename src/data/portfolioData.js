@@ -1,57 +1,66 @@
-import { 
-  FaAws, FaDocker, FaJava, FaReact, FaNodeJs, FaGithub, FaLinkedin, 
-  FaEnvelope, FaExternalLinkAlt, FaServer, FaCode, FaCloud, FaCheckCircle, 
-  FaGoogle, FaGraduationCap, FaCertificate, FaNetworkWired, FaWindows, 
-  FaDatabase, FaLock, FaCalendarAlt, FaMapMarkerAlt, FaBriefcase, FaCheckDouble
+import {
+  FaAws, FaJava, FaReact, FaNodeJs, FaGithub, FaLinkedin,
+  FaEnvelope, FaExternalLinkAlt, FaServer, FaCode, FaCloud,
+  FaGoogle, FaGraduationCap, FaCertificate, FaNetworkWired, FaWindows,
+  FaDatabase, FaLock, FaMapMarkerAlt, FaBriefcase, FaCheckDouble,
+  FaHeadset, FaComments, FaRobot, FaShieldAlt, FaBrain, FaAward, FaLinux
 } from 'react-icons/fa';
-import { 
-  SiPostgresql, SiSpringboot, SiTypescript, SiJavascript, 
-  SiTailwindcss, SiDocker, SiNginx, SiGooglecloud, SiCisco 
+import {
+  SiPostgresql, SiSpringboot, SiTypescript, SiJavascript,
+  SiTailwindcss, SiDocker, SiNginx, SiGooglecloud, SiCisco
 } from 'react-icons/si';
 
 export const personalInfo = {
   name: "Nicolás Jesús Regueira González",
   shortName: "Nicolás Regueira",
   initials: "NR",
-  role: "Desarrollador Full Stack | Infraestructura TI | Cloud",
-  tagline: "Infraestructura · Desarrollo · Cloud",
-  subtitle: "Java 21 & Spring Boot 3 · React 19 & TypeScript · AWS Cloud Practitioner",
+  role: "Desarrollador Full Stack | Cloud AWS & Amazon Connect | Infraestructura TI",
+  tagline: "Infraestructura · Operaciones · Cloud AWS · Full Stack",
+  subtitle: "Java 21 & Spring Boot 3 · React & TypeScript · AWS Cloud Practitioner & Amazon Connect",
   location: "Santiago, Chile",
   email: "regueira2010@gmail.com",
   linkedin: "https://www.linkedin.com/in/nregueira",
   github: "https://github.com/regueira2010",
-  bio: "De mantener servidores Windows y redes corporativas a construir arquitecturas de software completas en Java, Spring Boot y React. Un perfil híbrido con visión integral: desde el hardware y la infraestructura física hasta la arquitectura de microservicios y la nube.",
+  credly: "https://www.credly.com/users/nicolas-j-regueira-g/badges/credly",
+  skillBuilder: "https://skillsprofile.skillbuilder.aws/user/nregueira/certification-badges",
+  bio: "Puente real entre Soporte TI e Infraestructura, Operaciones y Atención al Cliente, Cloud AWS (incluyendo Amazon Connect y arquitectura Serverless/OAC a costo $0) y Desarrollo Full Stack con Java 21, Spring Boot 3, React y TypeScript.",
   story: [
-    "Durante más de 10 años forjé mi trayectoria profesional en soporte TI e infraestructura: administración de servidores Windows/Linux, redes corporativas y continuidad operativa de sistemas críticos. Aprendí en primera persona cómo opera la tecnología desde su base.",
-    "Llevé mi pasión por crear soluciones al siguiente nivel profesionalizándome en desarrollo de software: completé formación intensiva en Java Backend (Globant Talento Ready) y especializaciones en React, construyendo proyectos con foco estricto en buenas prácticas, Arquitectura Hexagonal y TDD.",
-    "Mi mayor valor diferencial es unir ambos mundos: entiendo la resiliencia de la red, la seguridad del servidor y el modelado de datos en PostgreSQL, al mismo tiempo que diseño APIs RESTful de alto rendimiento en Spring Boot y SPAs modernas con React 19."
+    "Durante más de 10 años construí mi base profesional en Soporte TI, Infraestructura y Operaciones/Atención al Cliente: administración de servidores Windows y Linux, redes corporativas, gestión de incidentes y contacto directo con usuarios finales para asegurar la continuidad operativa.",
+    "Evolucioné hacia la nube AWS obteniendo la certificación AWS Certified Cloud Practitioner (Ene 2026) y la especialización completa de 5 badges AWS Knowledge en Amazon Connect (Nov–Dic 2026), implementando soluciones omnicanal con Amazon Lex V2 y arquitecturas Serverless/OAC (S3 privado + CloudFront) a costo $0.",
+    "En paralelo consolidé mi perfil como Desarrollador Full Stack con Java 21, Spring Boot 3 (Globant Talento Ready), React, TypeScript, PostgreSQL, Arquitectura Hexagonal y TDD, uniendo la operación del negocio, la infraestructura cloud y la ingeniería de software."
   ]
 };
+
+export const aboutTechBadges = [
+  'Java 21', 'Spring Boot 3', 'React 19', 'TypeScript',
+  'Amazon Connect', 'Amazon Lex V2', 'AWS Cloud (OAC)', 'PostgreSQL',
+  'TDD (JUnit 5)', 'Docker', 'Hexagonal Arch', 'Linux & Redes'
+];
 
 export const journeyPillars = [
   {
     icon: FaServer,
-    title: "Infraestructura",
+    title: "Soporte TI & Operaciones",
     subtitle: "+10 años experiencia",
-    description: "Soporte TI, redes corporativas, administración de servidores Windows/Linux y continuidad operativa."
+    description: "Infraestructura Windows/Linux, redes corporativas, continuidad operativa y atención al cliente orientada a resolución efectiva."
+  },
+  {
+    icon: FaCloud,
+    title: "Cloud AWS & Amazon Connect",
+    subtitle: "Certified + 5 Badges Connect",
+    description: "AWS Cloud Practitioner, Amazon Connect + Lex V2, Contact Flows, CloudWatch y arquitectura Serverless/OAC a costo $0."
   },
   {
     icon: FaCode,
     title: "Desarrollo Full Stack",
-    subtitle: "Backend & Frontend",
-    description: "Java 21, Spring Boot 3, Arquitectura Hexagonal, React 19, TypeScript, PostgreSQL y TDD (JUnit 5)."
-  },
-  {
-    icon: FaCloud,
-    title: "Cloud & DevOps",
-    subtitle: "AWS Certified",
-    description: "AWS Cloud Practitioner, Google Cloud Core Infra, contenedores Docker, Nginx y entornos serverless."
+    subtitle: "Java 21 & React / TS",
+    description: "Spring Boot 3, Arquitectura Hexagonal, React 19, TypeScript, PostgreSQL, TDD (JUnit 5) y Docker."
   }
 ];
 
 export const skillCategories = [
   {
-    title: "Desarrollo Backend & Frontend",
+    title: "Desarrollo Full Stack",
     subtitle: "Java 21 · Spring Boot 3 · React 19 · TypeScript",
     icon: FaCode,
     color: "text-green-400",
@@ -69,69 +78,73 @@ export const skillCategories = [
     ]
   },
   {
-    title: "Cloud, DevOps & Contenedores",
-    subtitle: "AWS · Google Cloud · Docker · Nginx",
+    title: "Cloud AWS, Connect & DevOps",
+    subtitle: "Amazon Connect · Lex V2 · Serverless/OAC · Docker",
     icon: FaCloud,
     color: "text-aws",
     skills: [
       { name: "AWS Cloud Practitioner", icon: FaAws, level: "Certificado" },
+      { name: "Amazon Connect & Flows", icon: FaHeadset, level: "Especialista" },
+      { name: "Amazon Lex V2 (NLU)", icon: FaRobot, level: "Práctica" },
+      { name: "S3 + CloudFront (OAC $0)", icon: FaCloud, level: "Práctica" },
+      { name: "CloudWatch Logs & Metrics", icon: FaDatabase, level: "Práctica" },
       { name: "Google Cloud Core Infra", icon: SiGooglecloud, level: "Certificado" },
-      { name: "Docker & Containers", icon: SiDocker, level: "Práctica" },
-      { name: "Nginx Web Server", icon: SiNginx, level: "Práctica" },
-      { name: "VPC, IAM & Security", icon: FaLock, level: "Práctica" },
-      { name: "Git & Version Control", icon: FaGithub, level: "Avanzado" }
+      { name: "Docker & Nginx", icon: SiDocker, level: "Práctica" },
+      { name: "VPC, IAM & Security", icon: FaLock, level: "Práctica" }
     ]
   },
   {
-    title: "Infraestructura & Continuidad TI",
-    subtitle: "10+ años de base sólida en soporte empresarial",
+    title: "Infraestructura TI & Operaciones",
+    subtitle: "Soporte TI · Redes · Linux · Atención al Cliente",
     icon: FaServer,
     color: "text-blue-400",
     skills: [
       { name: "Soporte TI Corporativo", icon: FaServer, level: "Experto" },
-      { name: "Servidores Windows / Linux", icon: FaWindows, level: "Experto" },
+      { name: "Operaciones & Atención Cliente", icon: FaComments, level: "Experto" },
+      { name: "Servidores Windows", icon: FaWindows, level: "Experto" },
+      { name: "Linux Essentials (Cisco)", icon: FaLinux, level: "Certificado" },
       { name: "Redes LAN / WAN / TCP-IP", icon: FaNetworkWired, level: "Avanzado" },
       { name: "Active Directory & GPOs", icon: FaWindows, level: "Avanzado" },
-      { name: "Backup & Disaster Recovery", icon: FaDatabase, level: "Avanzado" },
-      { name: "Ciberseguridad (Cisco)", icon: SiCisco, level: "Práctica" }
+      { name: "Network Support & Security", icon: SiCisco, level: "Certificado" },
+      { name: "Backup & Disaster Recovery", icon: FaDatabase, level: "Avanzado" }
     ]
   }
 ];
 
 export const experiences = [
   {
-    title: "Desarrollador Full Stack & Backend",
+    title: "Cloud AWS, Amazon Connect & Full Stack Developer",
     period: "2023 - Actualidad",
     icon: FaCode,
     color: "text-green-400",
     responsibilities: [
-      "Diseño y desarrollo de arquitecturas backend resilientes con Java 21 y Spring Boot 3 aplicando Arquitectura Hexagonal y TDD.",
-      "Construcción de APIs de alto rendimiento con rate-limiting (Bucket4j), caché L1 en memoria (Caffeine) y persistencia relacional con PostgreSQL.",
-      "Desarrollo de SPAs reactivas con React 19, Zustand y sincronización multi-pestaña en tiempo real mediante BroadcastChannel API.",
-      "Egresado del programa intensivo Globant Talento Ready enfocado en Java, Spring Boot, Spring Data JPA y pruebas unitarias con JUnit 5."
+      "Implementación de soluciones omnicanal en AWS con Amazon Connect, Amazon Lex V2 (NLU es_419), Contact Flows, CCP y CloudWatch Logs.",
+      "Diseño y despliegue de arquitecturas Serverless/OAC a costo $0 (Amazon S3 privado + CloudFront) con pipelines CI/CD automatizados en GitHub Actions.",
+      "Desarrollo de arquitecturas backend resilientes con Java 21 y Spring Boot 3 aplicando Arquitectura Hexagonal, Bucket4j, Caffeine, PostgreSQL y TDD (JUnit 5).",
+      "Construcción de SPAs reactivas con React 19, TypeScript y Zustand, egresado del programa intensivo Globant Talento Ready."
     ]
   },
   {
-    title: "Técnico en Soporte TI e Infraestructura",
+    title: "Técnico en Soporte TI, Infraestructura & Operaciones",
     period: "2020 - Actualidad",
     icon: FaServer,
     color: "text-blue-400",
     responsibilities: [
-      "Administración y soporte integral a plataformas cliente Windows/Linux, hardware y estaciones de trabajo críticas.",
-      "Gestión y configuración de redes corporativas, direccionamiento IP, switching y administración de Active Directory.",
-      "Implementación de directivas de seguridad corporativa, copias de seguridad redundantes y recuperación ante fallas.",
-      "Garantía de continuidad operativa de la infraestructura que soporta las aplicaciones empresariales."
+      "Soporte integral TI y atención directa a clientes internos/externos para garantizar continuidad operativa y tiempos de respuesta.",
+      "Administración de plataformas Windows/Linux, hardware corporativo y estaciones de trabajo críticas.",
+      "Configuración de redes LAN/WAN, direccionamiento IP, switching y administración de Active Directory.",
+      "Implementación de directivas de seguridad, respaldos redundantes y planes de recuperación ante fallas."
     ]
   },
   {
     title: "Desarrollador Web & Consultor TI Freelance",
     period: "2010 - Actualidad",
-    icon: FaCode,
+    icon: FaCloud,
     color: "text-aws",
     responsibilities: [
       "Construcción y entrega de aplicaciones web personalizadas con React, Node.js y Firebase para clientes independientes.",
       "Gestión de despliegues, configuración de servidores web, certificados SSL y optimización de rendimiento.",
-      "Atención directa a clientes para traducir necesidades operativas en soluciones tecnológicas estables."
+      "Levantamiento de requerimientos y atención al cliente para traducir necesidades operativas en soluciones tecnológicas estables."
     ]
   },
   {
@@ -148,6 +161,36 @@ export const experiences = [
 ];
 
 export const featuredProjects = [
+  {
+    title: "Conecta Company — Chat Omnicanal con Amazon Connect y Lex V2",
+    subtitle: "Contact Center Cloud Omnicanal con Bot NLU (es_419) y Observabilidad",
+    date: "Diciembre 2026",
+    description: "Solución de atención omnicanal implementada sobre Amazon Connect y Amazon Lex V2. Integra un sitio web estático alojado en Amazon S3 (us-east-1) con el Communication Widget de Connect, bot conversacional calibrado en español latinoamericano y enrutamiento inteligente hacia agentes en el Contact Control Panel (CCP).",
+    type: "Cloud Contact Center / AWS",
+    techStack: [
+      "Amazon Connect",
+      "Amazon Lex V2",
+      "Amazon S3",
+      "CloudWatch Logs",
+      "Contact Flows",
+      "NLU (es_419)",
+      "CCP",
+      "Analytics"
+    ],
+    features: [
+      "Sitio estático en Amazon S3 (us-east-1) integrado con el Communication Widget de Amazon Connect",
+      "Bot conversacional en Amazon Lex V2 (es_419) con 10 intenciones personalizadas (6 rutas principales y 4 de submenús) + FallbackIntent, umbral de confianza 0.90 y alias live",
+      "Contact Flow completo: fijación de idioma (System.Language = es-419), submenús de segundo nivel, control de reintentos (Loop = 2), Chat timeout de 60s y enrutamiento a BasicQueue / CCP",
+      "Depuración en vivo mediante CloudWatch Logs (Set logging behavior / eventos GetUserInput) y validación en Historical Metrics y Contact Search"
+    ],
+    links: [],
+    // Para agregar capturas estáticas o enlaces permanentes en el futuro:
+    // image: "/images/conecta-company-architecture.png",
+    // links: [{ label: "Ver Arquitectura", url: "/docs/conecta-company", icon: FaExternalLinkAlt }],
+    architectureNote: "Arquitectura documentada sobre laboratorio real en AWS (us-east-1). Se omiten URLs temporales de laboratorio S3 para evitar enlaces rotos en producción.",
+    logo: FaHeadset,
+    logoColor: "text-aws"
+  },
   {
     title: "AWS Cloud Catalog Ecosystem",
     subtitle: "Ecosistema Full Stack: Java 21 Spring Boot + React 19 Client",
@@ -248,18 +291,27 @@ export const certifications = [
   {
     name: "AWS Certified Cloud Practitioner",
     issuer: "Amazon Web Services (AWS)",
+    date: "Ene 2026",
     icon: FaAws,
     color: "text-aws",
     badge: "aws",
     highlight: "Certificación Oficial Cloud"
   },
   {
-    name: "Google Project Management",
-    issuer: "Google (Certificado Profesional)",
+    name: "Google Project Management Professional Certificate",
+    issuer: "Google",
     icon: FaGoogle,
     color: "text-blue-400",
     badge: "google",
     highlight: "Metodologías Ágiles & Scrum"
+  },
+  {
+    name: "Google AI Essentials",
+    issuer: "Google",
+    icon: FaBrain,
+    color: "text-indigo-400",
+    badge: "google-ai",
+    highlight: "Productividad & IA Generativa"
   },
   {
     name: "Google Cloud: Infraestructura Core",
@@ -286,20 +338,94 @@ export const certifications = [
     highlight: "React Moderno & Arquitectura"
   },
   {
-    name: "Ciberseguridad & Conciencia Digital",
-    issuer: "Cisco Networking Academy",
-    icon: SiCisco,
-    color: "text-teal-400",
-    badge: "cisco",
-    highlight: "Seguridad de Redes Corporativas"
-  },
-  {
     name: "Negociación Estratégica",
     issuer: "ESADE Business School",
     icon: FaCertificate,
     color: "text-purple-400",
     badge: "esade",
     highlight: "Estrategia & Toma de Decisiones"
+  }
+];
+
+export const amazonConnectBadges = [
+  {
+    name: "AWS Knowledge: Amazon Connect Fundamentals",
+    period: "Nov–Dic 2026",
+    focus: "Arquitectura base, instancias, colas y enrutamiento"
+  },
+  {
+    name: "AWS Knowledge: Amazon Connect AI Fundamentals",
+    period: "Nov–Dic 2026",
+    focus: "Integración con Lex V2, NLU e IA conversacional"
+  },
+  {
+    name: "AWS Knowledge: Amazon Connect Reporting & Analytics",
+    period: "Nov–Dic 2026",
+    focus: "Historical Metrics, Contact Search y observabilidad"
+  },
+  {
+    name: "AWS Knowledge: Amazon Connect Communications Specialist",
+    period: "Nov–Dic 2026",
+    focus: "Canales de voz/chat, Communication Widget y CCP"
+  },
+  {
+    name: "AWS Knowledge: Amazon Connect Developer",
+    period: "Nov–Dic 2026",
+    focus: "Contact Flows avanzados, atributos y extensibilidad"
+  }
+];
+
+export const ciscoBadges = [
+  { name: "Linux Essentials", year: "2026", issuer: "Cisco Networking Academy" },
+  { name: "Network Support and Security", year: "2026", issuer: "Cisco Networking Academy" },
+  { name: "Cisco Networking Academy Learn-A-Thon 2026", year: "2026", issuer: "Cisco Networking Academy" },
+  { name: "English for IT", year: "2026", issuer: "Cisco Networking Academy" },
+  { name: "Ciberseguridad & Conciencia Digital", year: "2026", issuer: "Cisco Networking Academy" }
+];
+
+export const awsLabsAndEducate = {
+  interactiveLabs: [
+    { name: "AWS Cloud Quest: Cloud Practitioner", issuer: "AWS Training & Certification" },
+    { name: "AWS SimuLearn - Cloud Practitioner", issuer: "AWS Skill Builder" }
+  ],
+  educateBadges: [
+    "Cloud 101",
+    "Cloud Ops",
+    "Security",
+    "Networking",
+    "Serverless",
+    "Databases",
+    "Storage",
+    "Compute",
+    "GenAI",
+    "ML Foundations"
+  ]
+};
+
+export const verificationLinks = [
+  {
+    label: "Credly Badges",
+    url: "https://www.credly.com/users/nicolas-j-regueira-g/badges/credly",
+    icon: FaAward,
+    description: "Insignias verificables (AWS, Cisco, Google)"
+  },
+  {
+    label: "AWS Skill Builder",
+    url: "https://skillsprofile.skillbuilder.aws/user/nregueira/certification-badges",
+    icon: FaAws,
+    description: "Perfil oficial de certificaciones y AWS Knowledge"
+  },
+  {
+    label: "GitHub",
+    url: "https://github.com/regueira2010",
+    icon: FaGithub,
+    description: "Repositorios y código fuente"
+  },
+  {
+    label: "LinkedIn",
+    url: "https://www.linkedin.com/in/nregueira",
+    icon: FaLinkedin,
+    description: "Trayectoria profesional y red"
   }
 ];
 

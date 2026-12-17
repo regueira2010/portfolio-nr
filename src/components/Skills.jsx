@@ -29,7 +29,7 @@ const Skills = () => {
           </motion.h2>
           
           <motion.p variants={cardVariants} className="text-center text-text-secondary mb-12 max-w-2xl mx-auto">
-            Un perfil híbrido que combina experiencia en infraestructura con desarrollo fullstack moderno
+            Un perfil integral que une Soporte TI, Operaciones y Atención al Cliente con Cloud AWS (Amazon Connect & Serverless/OAC) y Desarrollo Full Stack
           </motion.p>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -56,7 +56,7 @@ const Skills = () => {
                         skill.level === 'Experto' ? 'bg-green-500/20 text-green-400' :
                         skill.level === 'Avanzado' ? 'bg-blue-500/20 text-blue-400' :
                         skill.level === 'Intermedio' ? 'bg-yellow-500/20 text-yellow-400' :
-                        skill.level === 'Certificado' ? 'bg-aws/20 text-aws' :
+                        skill.level === 'Certificado' || skill.level === 'Especialista' ? 'bg-aws/20 text-aws' :
                         'bg-gray-500/20 text-gray-400'
                       }`}>
                         {skill.level}
